@@ -1,0 +1,662 @@
+    <!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PASHAMOB ZONE — Mobile Accessories, Cases, Chargers & More</title>
+    <meta name="description"
+        content="PASHAMOB ZONE — Premium mobile accessories: phone cases, chargers, earbuds, screen protectors, power banks & smartwatches. Free shipping over $49. Secure checkout.">
+    <meta name="keywords"
+        content="mobile accessories, phone cases, chargers, earbuds, power bank, screen protector, smartwatch, mobile hub, PASHAMOB ZONE">
+    <link rel="canonical" href="https://pashamob-zone.example/">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph -->
+    <meta property="og:title" content="PASHAMOB ZONE — Mobile Accessories, Cases, Chargers & More">
+    <meta property="og:description"
+        content="Shop top-quality mobile accessories at PASHAMOB ZONE. Fast shipping, warranty & easy returns.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pashamob-zone.example/">
+    <meta property="og:image" content="https://source.unsplash.com/1200x630/?mobile,accessories">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PASHAMOB ZONE — Mobile Accessories">
+    <meta name="twitter:description"
+        content="Shop top-quality mobile accessories at PASHAMOB ZONE. Fast shipping, warranty & easy returns.">
+    <meta name="twitter:image" content="https://source.unsplash.com/1200x630/?mobile,accessory">
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "name":"PASHAMOB ZONE",
+        "url":"https://pashamob-zone.example/",
+        "logo":"https://source.unsplash.com/400x100/?mobile,logo",
+        "sameAs":[]
+      },
+      {
+        "@type":"WebSite",
+        "url":"https://pashamob-zone.example/",
+        "potentialAction":{
+          "@type":"SearchAction",
+          "target":"https://pashamob-zone.example/?s={search_term_string}",
+          "query-input":"required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --brand: #0d6efd;
+            --muted: #6c757d
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            line-height: 1.5;
+            color: #222;
+        }
+
+        .hero {
+            background: linear-gradient(180deg, rgba(13, 110, 253, 0.06), rgba(13, 110, 253, 0.02));
+            padding: 4rem 0
+        }
+
+        .product-card img {
+            height: 220px;
+            object-fit: cover
+        }
+
+        .badge-sale {
+            background: #ff6b6b;
+            color: #fff
+        }
+
+        footer {
+            background: #f8f9fa
+        }
+
+        .feature-icon {
+            font-size: 1.6rem;
+            color: var(--brand)
+        }
+
+        .category-card img {
+            height: 160px;
+            object-fit: cover
+        }
+
+        .testimonial {
+            background: #fff;
+            border: 1px solid #e9ecef;
+            padding: 1.25rem;
+            border-radius: .5rem
+        }
+
+        .faq dt {
+            font-weight: 600
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0
+        }
+
+        @media (min-width:1200px) {
+            .container-xl {
+                max-width: 1100px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container container-xl">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <img src="https://source.unsplash.com/160x40/?mobile,logo" alt="PASHAMOB ZONE logo" height="34"
+                    class="me-2">
+                <span class="fw-bold">PASHAMOB ZONE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+                aria-controls="nav" aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <form class="d-flex me-3" role="search" onsubmit="event.preventDefault(); performSearch()">
+                    <input id="searchInput" class="form-control me-2" type="search" placeholder="Search accessories"
+                        aria-label="Search">
+                    <button class="btn btn-outline-secondary" type="button" onclick="performSearch()"><i
+                            class="bi bi-search"></i></button>
+                </form>
+                <div class="d-flex align-items-center">
+                    <button class="btn btn-outline-primary me-2" onclick="toggleCart()"><i class="bi bi-cart"></i> <span
+                            id="cartCount" class="badge bg-primary rounded-pill ms-1">0</span></button>
+                    <a class="btn btn-primary" href="#checkout">Checkout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero">
+        <div class="container container-xl">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-5 fw-bold">PASHAMOB ZONE — Mobile accessories that fit your life</h1>
+                    <p class="lead text-muted">Cases, chargers, earbuds, screen protectors and power banks — curated for
+                        quality and durability. Free shipping on orders over $49.</p>
+                    <div class="d-flex gap-2">
+                        <a href="#products" class="btn btn-lg btn-primary">Shop Bestsellers</a>
+                        <a href="#categories" class="btn btn-outline-secondary">Explore Categories</a>
+                    </div>
+                    <ul class="list-unstyled mt-4 small text-muted">
+                        <li><i class="bi bi-check2-circle me-2 text-success"></i>30-day returns • 1-year warranty on
+                            select items</li>
+                        <li><i class="bi bi-shield-lock me-2 text-success"></i>Secure checkout • Fast delivery</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://source.unsplash.com/720x480/?mobile,accessories,earbuds" alt="Mobile accessories"
+                        class="img-fluid rounded shadow-sm">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <div class="container container-xl">
+
+            <!-- Features -->
+            <section class="mb-5">
+                <div class="row text-center g-3">
+                    <div class="col-6 col-md-3">
+                        <div class="p-3">
+                            <div class="feature-icon mb-2"><i class="bi bi-truck"></i></div>
+                            <div class="fw-semibold">Free Shipping</div>
+                            <div class="small text-muted">Over $49</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3">
+                            <div class="feature-icon mb-2"><i class="bi bi-arrow-counterclockwise"></i></div>
+                            <div class="fw-semibold">Easy Returns</div>
+                            <div class="small text-muted">30-day policy</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3">
+                            <div class="feature-icon mb-2"><i class="bi bi-phone"></i></div>
+                            <div class="fw-semibold">Quality Checked</div>
+                            <div class="small text-muted">Durable & tested</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3">
+                            <div class="feature-icon mb-2"><i class="bi bi-shield-lock"></i></div>
+                            <div class="fw-semibold">Secure Payments</div>
+                            <div class="small text-muted">SSL & trusted gateways</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories -->
+            <section id="categories" class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 m-0">Shop by category</h2>
+                    <a href="#products">View all products</a>
+                </div>
+                <div class="row g-3">
+                    <div class="col-6 col-md-3">
+                        <a class="card border-0 shadow-sm h-100 text-decoration-none text-dark category-card"
+                            href="#products">
+                            <img class="card-img" loading="lazy"
+                                src="data:image/jpeg;base64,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"
+                                alt="Phone Cases" class="card-img-top rounded-top">
+                            <div class="card-body text-center">
+                                <div class="fw-semibold">Phone Cases</div>
+                                <div class="small text-muted">Protective & stylish</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a class="card border-0 shadow-sm h-100 text-decoration-none text-dark category-card"
+                            href="#products">
+                            <img class="card-img" loading="lazy"
+                                src="https://img.drz.lazcdn.com/static/pk/p/86f567bbc9eafb3cd5919da1318ef8b8.jpgstyle=width:1600px;height:2400px;display:inline;vertical-align:middle_960x960q80.jpg_.webp"
+                                alt="Chargers" class="card-img-top rounded-top">
+                            <div class="card-body text-center">
+                                <div class="fw-semibold">Chargers & Cables</div>
+                                <div class="small text-muted">Fast charge options</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a class="card border-0 shadow-sm h-100 text-decoration-none text-dark category-card"
+                            href="#products">
+                            <img class="card-img" loading="lazy"
+                                src="https://images-cdn.ubuy.co.in/649d6af87ff8a12a1b0bc8db-wireless-earbuds-bluetooth-5-3-earbuds.jpg"
+                                alt="Audio" class="card-img-top rounded-top">
+                            <div class="card-body text-center">
+                                <div class="fw-semibold">Earbuds & Headphones</div>
+                                <div class="small text-muted">Noise-cancelling & wireless</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a class="card border-0 shadow-sm h-100 text-decoration-none text-dark category-card"
+                            href="#products">
+                            <img class="card-img" loading="lazy"
+                                src="https://images.philips.com/is/image/philipsconsumer/6b679765189446f4b3aab0bf00788c3b?$pnglarge$&wid=960"
+                                alt="Power Banks" class="card-img-top rounded-top">
+                            <div class="card-body text-center">
+                                <div class="fw-semibold">Power Banks</div>
+                                <div class="small text-muted">High capacity & compact</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured products (long list: 16 items) -->
+            <section id="products" class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 m-0">Featured products</h2>
+                    <div>
+                        <label class="me-2">Sort</label>
+                        <select id="sortSelect" class="form-select d-inline-block w-auto" onchange="sortProducts()">
+                            <option value="default">Recommended</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="productGrid" class="row g-4">
+                    <!-- JS will insert product cards here -->
+                </div>
+
+                <!-- Pagination (visual only) -->
+                <div class="d-flex justify-content-center mt-4">
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination mb-0">
+                            <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </section>
+
+            <!-- Product category band -->
+            <section class="py-5 mb-5 bg-light rounded-3">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-6">
+                        <h3 class="mb-2">Quality accessories, tested for every day</h3>
+                        <p class="text-muted">At PASHAMOB ZONE we select durable accessories that protect and enhance
+                            your device. From shock-proof cases to USB-C fast chargers — every product is verified for
+                            compatibility and safety.</p>
+                        <a href="#products" class="btn btn-outline-primary">Shop all accessories</a>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img loading="lazy"
+                            src="https://nrmobileaccessories.com/cdn/shop/files/NR-acces.png?v=1735376168&width=3840"
+                            alt="Accessories showcase" class="img-fluid rounded">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 m-0">What customers say</h2>
+                    <a href="#contact">Write a review</a>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <div class="testimonial">
+                            <div class="d-flex align-items-center mb-2">
+                                <img src="https://source.unsplash.com/80x80/?person,smile" alt="Customer"
+                                    class="rounded-circle me-2" width="48" height="48">
+                                <div>
+                                    <div class="fw-semibold">Aisha K.</div>
+                                    <div class="small text-muted">Verified buyer</div>
+                                </div>
+                            </div>
+                            <p class="mb-0 small text-muted">Great cases—perfect fit for my phone and the material feels
+                                premium. Fast delivery!</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial">
+                            <div class="d-flex align-items-center mb-2">
+                                <img src="https://source.unsplash.com/80x80/?man,portrait" alt="Customer"
+                                    class="rounded-circle me-2" width="48" height="48">
+                                <div>
+                                    <div class="fw-semibold">Bilal R.</div>
+                                    <div class="small text-muted">Verified buyer</div>
+                                </div>
+                            </div>
+                            <p class="mb-0 small text-muted">Excellent chargers — quick charging and compact. Highly
+                                recommended.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial">
+                            <div class="d-flex align-items-center mb-2">
+                                <img src="https://source.unsplash.com/80x80/?woman,portrait" alt="Customer"
+                                    class="rounded-circle me-2" width="48" height="48">
+                                <div>
+                                    <div class="fw-semibold">Sana M.</div>
+                                    <div class="small text-muted">Verified buyer</div>
+                                </div>
+                            </div>
+                            <p class="mb-0 small text-muted">Customer support was helpful when I had a question about
+                                compatibility. 5 stars.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section class="mb-5">
+                <h2 class="h4 mb-3">Frequently asked questions</h2>
+                <dl class="row faq">
+                    <dt class="col-sm-3">Shipping time</dt>
+                    <dd class="col-sm-9 text-muted">Orders typically ship within 1–2 business days. Delivery depends on
+                        your location.</dd>
+
+                    <dt class="col-sm-3">Warranty</dt>
+                    <dd class="col-sm-9 text-muted">Select products include a 1-year limited warranty. See product page
+                        for details.</dd>
+
+                    <dt class="col-sm-3">Returns</dt>
+                    <dd class="col-sm-9 text-muted">30-day returns. Item must be unused and in original packaging.</dd>
+
+                    <dt class="col-sm-3">Payment methods</dt>
+                    <dd class="col-sm-9 text-muted">We accept major credit cards and trusted payment gateways.</dd>
+                </dl>
+            </section>
+
+            <!-- Newsletter & contact -->
+            <section id="about" class="mb-5">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-6">
+                        <h2 class="h4">About PASHAMOB ZONE</h2>
+                        <p class="text-muted">PASHAMOB ZONE is a mobile accessories specialist bringing durable,
+                            affordable and stylish accessories to customers across the country. Our team carefully
+                            selects each item to meet quality standards.</p>
+                        <ul class="small text-muted">
+                            <li>Curated selection — tested for quality</li>
+                            <li>Local support & warranties</li>
+                            <li>Secure checkout & privacy-first approach</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h5">Stay in touch</h3>
+                        <form onsubmit="event.preventDefault(); subscribe()" class="row g-2">
+                            <div class="col-8">
+                                <input id="emailInput" type="email" class="form-control" placeholder="you@example.com"
+                                    required>
+                            </div>
+                            <div class="col-4">
+                                <button class="btn btn-primary w-100" type="submit">Subscribe</button>
+                            </div>
+                            <div class="col-12 mt-2 small text-muted">Subscribe for new arrivals, discounts, and
+                                how-tos.</div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact" class="mb-5">
+                <h2 class="h4 mb-3">Contact us</h2>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <form onsubmit="event.preventDefault(); contactUs()">
+                            <div class="mb-3">
+                                <label class="form-label">Full name</label>
+                                <input type="text" class="form-control" id="contactName" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" id="contactEmail" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" id="contactMessage" rows="4" required></textarea>
+                            </div>
+                            <button class="btn btn-primary" type="submit">Send message</button>
+                        </form>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 bg-white shadow-sm">
+                            <h5>Support</h5>
+                            <p class="small text-muted mb-1"><strong>Email:</strong> support@pashamob-zone.example</p>
+                            <p class="small text-muted mb-1"><strong>Phone:</strong> +92 300 0000000</p>
+                            <p class="small text-muted mb-0"><strong>Address:</strong> Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Cart drawer -->
+    <div id="cartDrawer" class="position-fixed top-0 end-0 vh-100 bg-white shadow p-3"
+        style="width:380px;transform:translateX(110%);transition:transform .25s ease;z-index:1050">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h5 class="m-0">Your cart</h5>
+            <button class="btn-close" onclick="toggleCart()" aria-label="Close cart"></button>
+        </div>
+        <div id="cartItems" class="overflow-auto" style="max-height:60vh"></div>
+        <div class="mt-3">
+            <div class="d-flex justify-content-between align-items-center mb-2"><strong>Total</strong><strong
+                    id="cartTotal">$0.00</strong></div>
+            <a id="checkoutBtn" href="#checkout" class="btn btn-primary w-100">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container container-xl">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>PASHAMOB ZONE</h5>
+                    <p class="small text-muted">Mobile accessories curated for you. &copy; <span id="year"></span>
+                        PASHAMOB ZONE.</p>
+                </div>
+                <div class="col-md-2 mb-3">
+                    <h6>Shop</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#products">All Products</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#contact">Support</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h6>Support</h6>
+                    <ul class="list-unstyled small text-muted">
+                        <li>Shipping & returns</li>
+                        <li>Warranty</li>
+                        <li>Privacy policy</li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h6>Connect</h6>
+                    <p class="small mb-1">Follow us on social media</p>
+                    <div class="d-flex gap-2">
+                        <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Twitter"><i
+                                class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal fade" id="quickViewModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body p-4">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img id="modalImage" src="https://source.unsplash.com/800x800/?mobile,accessory"
+                                alt="Product image" class="img-fluid rounded">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 id="modalTitle">Product title</h3>
+                            <p id="modalDesc" class="text-muted">Product description</p>
+                            <div class="mb-3"><strong id="modalPrice">$0.00</strong></div>
+                            <div class="d-flex gap-2 mb-3">
+                                <input id="modalQty" type="number" value="1" min="1" class="form-control w-25">
+                                <button class="btn btn-primary" onclick="addToCartFromModal()">Add to cart</button>
+                            </div>
+                            <div id="modalSku" class="small text-muted"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Product data (16 items) - using Unsplash source queries for images
+        const PRODUCTS = [
+            { id: 1, title: 'Rugged Armor Phone Case', price: 19.99, desc: 'Shockproof TPU case with raised edges for camera protection.', img: 'https://img.drz.lazcdn.com/static/pk/p/8887353d563e2430f1e6773f70e65a89.jpg_720x720q80.jpg', sku: 'CASE-001' },
+            { id: 2, title: 'Clear Slim Case', price: 14.99, desc: 'Transparent slim case that shows your phone color.', img: 'https://i5.walmartimages.com/seo/Apple-iPhone-15-Pro-Clear-Case-with-MagSafe_589ec2b1-f79e-41ec-b009-dbd3e2c9ba3a.f6adeaba949d141832773c6b2c4d93e1.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF', sku: 'CASE-002' },
+            { id: 3, title: 'Fast USB-C Charger 45W', price: 29.99, desc: 'Compact 45W USB-C fast charger with PD support.', img: 'https://truststore.pk/wp-content/uploads/2024/09/45w-3-pin.jpg', sku: 'CHR-003' },
+            { id: 4, title: 'Magnetic Wireless Charger', price: 39.99, desc: 'Magnetic wireless charger for compatible phones.', img: 'https://img.drz.lazcdn.com/static/pk/p/16aab81eaf42d7da32aa5f7d13f07091.jpg_720x720q80.jpg', sku: 'CHR-004' },
+            { id: 5, title: 'USB-C to Lightning Cable', price: 9.99, desc: 'Durable braided cable for fast syncing and charging.', img: './images/USB.jpg', sku: 'CAB-005' },
+            { id: 6, title: 'Portable Power Bank 10000mAh', price: 34.99, desc: 'Slim power bank with fast charging output.', img: './images/POWERBANK.jpg', sku: 'PB-006' },
+            { id: 7, title: 'Noise Cancelling Earbuds', price: 59.99, desc: 'True wireless earbuds with active noise cancellation.', img: './images/Noise.jpg', sku: 'EAR-007' },
+            { id: 8, title: 'Sport Bluetooth Headphones', price: 49.99, desc: 'Sweatproof Bluetooth headphones for workouts.', img: 'h./images/Headphones.jpg', sku: 'EAR-008' },
+            { id: 9, title: 'Tempered Glass Screen Protector', price: 12.99, desc: '9H hardness screen protector with oleophobic coating.', img: './images/Protector.jpg', sku: 'SP-009' },
+            { id: 10, title: 'Car Magnetic Phone Mount', price: 18.99, desc: 'Secure magnetic mount for dashboard and vents.', img: './images/car.jpg', sku: 'MNT-010' },
+            { id: 11, title: 'Stylish Wallet Case', price: 24.99, desc: 'Leather wallet case with card slots and kickstand.', img: './images/Case.jpg', sku: 'CASE-011' },
+            { id: 12, title: 'Smartwatch Band (Silicone)', price: 11.99, desc: 'Comfortable silicone band compatible with popular smartwatches.', img: './images/Band.jpg', sku: 'BND-012' },
+            { id: 13, title: 'USB-C Multiport Adapter', price: 39.99, desc: 'Hub with HDMI, USB-A, and SD card reader.', img: './images/Adapter.jpg', sku: 'HUB-013' },
+            { id: 14, title: 'Wireless Gaming Controller', price: 44.99, desc: 'Bluetooth controller for mobile gaming.', img: './images/Controller.jpg', sku: 'CTR-014' },
+            { id: 15, title: 'MagSafe Compatible Case', price: 22.99, desc: 'Slim case compatible with MagSafe accessories.', img: 'images/MagSafe.jpg', sku: 'CASE-015' },
+            { id: 16, title: 'Foldable Phone Stand', price: 8.99, desc: 'Portable stand for hands-free viewing.', img: 'images/Foldable.jpg', sku: 'ST-016' }
+        ];
+
+        // Render products
+        function renderProducts(list) {
+            const grid = document.getElementById('productGrid');
+            grid.innerHTML = '';
+            list.forEach(p => {
+                const col = document.createElement('div'); col.className = 'col-6 col-md-4 col-lg-3';
+                col.innerHTML = `
+      <div class="card product-card h-100 shadow-sm">
+        <div class="position-relative">
+          <img loading="lazy" src="${p.img}" alt="${p.title}" class="card-img-top rounded-top">
+          ${p.price < 20 ? '<span class="badge badge-sale position-absolute top-0 start-0 m-2 p-2">Sale</span>' : ''}
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h6 class="card-title">${p.title}</h6>
+          <p class="card-text text-muted small mb-2">${p.desc}</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="fw-bold">$${p.price.toFixed(2)}</div>
+            <div>
+              <button class="btn btn-sm btn-outline-secondary me-2" onclick='openQuickView(${p.id})'><i class="bi bi-eye"></i></button>
+              <button class="btn btn-sm btn-primary" onclick='addToCart(${p.id},1)'><i class="bi bi-cart-plus"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+                grid.appendChild(col);
+            });
+        }
+
+        // Basic client-side cart
+        let CART = JSON.parse(localStorage.getItem('pashamob_cart') || '[]');
+        function saveCart() { localStorage.setItem('pashamob_cart', JSON.stringify(CART)); updateCartUI(); }
+        function addToCart(id, qty = 1) {
+            const item = CART.find(i => i.id === id);
+            if (item) item.qty += qty; else { const p = PRODUCTS.find(x => x.id === id); CART.push({ id: p.id, title: p.title, price: p.price, qty: qty }); }
+            saveCart();
+            alert('Added to cart');
+        }
+        function addToCartFromModal() { const id = Number(document.getElementById('quickViewModal').dataset.pid); const qty = Number(document.getElementById('modalQty').value || 1); addToCart(id, qty); var modal = bootstrap.Modal.getInstance(document.getElementById('quickViewModal')); modal.hide(); }
+        function updateCartUI() {
+            const count = CART.reduce((s, i) => s + i.qty, 0); document.getElementById('cartCount').textContent = count;
+            const items = document.getElementById('cartItems'); items.innerHTML = '';
+            let total = 0;
+            CART.forEach(it => {
+                total += it.price * it.qty;
+                const div = document.createElement('div'); div.className = 'd-flex justify-content-between align-items-center mb-2';
+                div.innerHTML = `<div><div class="fw-semibold">${it.title}</div><div class="small text-muted">Qty: ${it.qty}</div></div><div class="text-end"><div>$${(it.price * it.qty).toFixed(2)}</div><button class='btn btn-sm btn-link text-danger p-0' onclick='removeFromCart(${it.id})'>Remove</button></div>`;
+                items.appendChild(div);
+            });
+            document.getElementById('cartTotal').textContent = `$${total.toFixed(2)}`;
+        }
+        function removeFromCart(id) { CART = CART.filter(i => i.id !== id); saveCart(); }
+        function toggleCart() { const drawer = document.getElementById('cartDrawer'); if (drawer.style.transform.includes('110%')) drawer.style.transform = 'translateX(0)'; else drawer.style.transform = 'translateX(110%)'; }
+
+        // Quick view modal
+        function openQuickView(id) {
+            const p = PRODUCTS.find(x => x.id === id); const modal = new bootstrap.Modal(document.getElementById('quickViewModal'));
+            document.getElementById('modalImage').src = p.img; document.getElementById('modalTitle').textContent = p.title; document.getElementById('modalDesc').textContent = p.desc; document.getElementById('modalPrice').textContent = `$${p.price.toFixed(2)}`; document.getElementById('modalSku').textContent = 'SKU: ' + p.sku; document.getElementById('quickViewModal').dataset.pid = p.id; modal.show();
+        }
+
+        // Search (simple client-side)
+        function performSearch() { const q = document.getElementById('searchInput').value.trim().toLowerCase(); if (!q) return renderProducts(PRODUCTS); const filtered = PRODUCTS.filter(p => (p.title + ' ' + p.desc).toLowerCase().includes(q)); renderProducts(filtered); }
+
+        // Sorting
+        function sortProducts() { const val = document.getElementById('sortSelect').value; let clone = [...PRODUCTS]; if (val === 'price-asc') clone.sort((a, b) => a.price - b.price); if (val === 'price-desc') clone.sort((a, b) => b.price - a.price); renderProducts(clone); }
+
+        // Subscribe and contact (demo)
+        function subscribe() { const email = document.getElementById('emailInput').value || ''; if (!email) return alert('Please enter an email'); alert('Thanks! You are subscribed (demo)'); document.getElementById('emailInput').value = ''; }
+        function contactUs() { const name = document.getElementById('contactName').value; const email = document.getElementById('contactEmail').value; const msg = document.getElementById('contactMessage').value; if (!name || !email || !msg) return alert('Please fill all fields'); alert('Thanks, ' + name + ' — we received your message (demo)'); document.getElementById('contactName').value = ''; document.getElementById('contactEmail').value = ''; document.getElementById('contactMessage').value = ''; }
+
+        // Init
+        document.getElementById('year').textContent = new Date().getFullYear(); renderProducts(PRODUCTS); updateCartUI();
+
+        // Accessibility: keyboard shortcut to focus search (Alt+S)
+        document.addEventListener('keydown', e => { if (e.altKey && e.key.toLowerCase() === 's') { e.preventDefault(); document.getElementById('searchInput').focus(); } });
+    </script>
+
+    <!-- Google Analytics placeholder (replace MEASUREMENT_ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); } gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+
+</body>
+
+</html>
